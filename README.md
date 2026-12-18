@@ -18,17 +18,17 @@
 
 ---
 
-### 💡 About Me
+### About Me
 
-- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at Bihar Engineering University, Patna *(CGPA: 8.43/10)*
-- 🚀 Interested in **Backend Systems, Full-Stack Web Apps, and Applied AI / LLM Agents**
-- 🤝 **Technical & Placement Cell Coordinator** at BEU Patna & former **Industrial Trainee at BSNL**
-- 🏆 Built and shipped a real-time MERN platform in 36 hours at **IIT Bhagalpur's Bit-By-Bit Hackathon** & cleared the **Smart India Hackathon** internal round
-- 📈 Solving DSA problems in **Java** on LeetCode *(50+ and counting)*
+- Pursuing **B.Tech in Computer Science & Engineering** at Bihar Engineering University, Patna *(CGPA: 8.43/10)*
+- Interested in **Backend Systems, Full-Stack Web Apps, and Applied AI / LLM Agents**
+-  **Technical & Placement Cell Coordinator** at BEU Patna & former **Industrial Trainee at BSNL**
+  
+-  Solving DSA problems in **Java** on LeetCode 
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 | Category | Technologies |
 | :--- | :--- |
@@ -41,7 +41,7 @@
 
 ---
 
-### 🚀 Featured Projects
+###   Projects
 
 #### 1. [AI Job Matching Agent](https://github.com/amiisha11/AI-Job-Matching-Agent) · [Live Demo ↗](https://ai-job-matching-agent-i7eclqklwezmqcxsxamgei.streamlit.app)
 Full-stack AI job discovery and resume analysis platform built with **Python, FastAPI, Streamlit, PostgreSQL (Supabase), SQLAlchemy, and Google Gemini**.
@@ -53,16 +53,11 @@ Full-stack AI job discovery and resume analysis platform built with **Python, Fa
 End-to-end Embedded IoT and Machine Learning safety platform built with **ESP32 (Arduino C++), Wokwi, MQTT, Python, scikit-learn, Streamlit Cloud, and Node.js**.
 - Fuses simulated drone crowd density with ground IoT telemetry (panic noise, MPU6050 vibration, DHT22 heat index, ultrasonic gates, PIR) in a **1 Hz closed-loop MQTT pipeline**
 - Benchmarked **6 supervised ML classifiers + Isolation Forest** on 541 recorded telemetry readings; **Random Forest achieved 89.64% F1-score** under realistic sensor noise
-- Deployed live on Streamlit Cloud with interactive demo mode, real-time MQTT hardware support, and automated `[ML]` alert feedback to the ESP32 OLED
-
-#### 3. StudyBridge — Student Mentorship & Doubt-Solving Platform
-Real-time **MERN** web application (**MongoDB, Express.js, React, Node.js, Socket.io, JWT**) built in 36 hours at IIT Bhagalpur's Bit-By-Bit Hackathon.
-- Matches students with verified mentors by subject, rating, and availability
-- Role-based access control (Student, Mentor, Admin) + real-time text, image, and voice doubt-solving via Socket.io
+- Deployed live on Streamlit Cloud with interactive demo mode, real-time MQTT hardware support, and automated `[ML]` alert feedback to the ESP32 OLED. 
 
 ---
 
-### 📜 Certifications
+###  Certifications
 
 - **Introduction to Large Language Models** — IBM
 - **Unleashing the Power of AI Agents** — IBM
