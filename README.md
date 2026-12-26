@@ -22,8 +22,6 @@
 
 - Pursuing **B.Tech in Computer Science & Engineering** at Bihar Engineering University, Patna *(CGPA: 8.43/10)*
 - Interested in **Backend Systems, Full-Stack Web Apps, and Applied AI / LLM Agents**
--  **Technical & Placement Cell Coordinator** at BEU Patna & former **Industrial Trainee at BSNL**
-  
 -  Solving DSA problems in **Java** on LeetCode 
 
 ---
